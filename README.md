@@ -31,3 +31,7 @@
 ![弱磁扩速模型](examples/02-morimoto-1990-field-weakening/images/open-and-run-overview.png)
 
 相关建模规则提供三种交付选择，开工前由用户选择文件形式。[Simulink 清晰建模与模块移植](https://github.com/YANG985-CMD/embedded-foc-simulink-codegen/tree/main/skills/simulink-readable-modeling)
+
+## 开源 FOC 硬件原理图
+
+除 Simulink 仿真示例外，[schematics/](schematics/) 目录还收录了 7 份经典开源 FOC 驱动板 PDF 原理图与 1 套 `moteus_c1` KiCad 分页原理图工程文件，供硬件对照学习。
