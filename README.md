@@ -13,6 +13,19 @@
 | 06 | [异步电机直接转矩控制](examples/06-takahashi-noguchi-1986-direct-torque-control/) | `.slx + .sldd` | [直接运行包](https://github.com/YANG985-CMD/motor-control-simulink-examples/releases/download/open-and-run-v2.0.0/06-takahashi-noguchi-1986-direct-torque-control-open-and-run.zip) |
 | 专题 | [SMO 与 Luenberger 观测器对比](examples/smo-luenberger-pmsm-observers/) | `.slx` | [直接运行包](https://github.com/YANG985-CMD/motor-control-simulink-examples/releases/download/open-and-run-v2.0.0/smo-luenberger-pmsm-observers-open-and-run.zip) |
 
+## 开源 FOC 硬件原理图（`schematics/`）
+
+| 编号 | 硬件原理图 | 格式 | 查看 |
+| --- | --- | --- | --- |
+| 01 | `SimpleFOCShield v3` | `.pdf` | [01_SimpleFOCShield_v3_原理图.pdf](schematics/01_SimpleFOCShield_v3_原理图.pdf) |
+| 02 | `BLDC FOC STM32G431 + DRV8323` | `.pdf` | [02_BLDC_FOC_STM32G431_DRV8323_原理图.pdf](schematics/02_BLDC_FOC_STM32G431_DRV8323_原理图.pdf) |
+| 03 | `flatmcu STM32G473 + DRV8353` | `.pdf` | [03_flatmcu_STM32G473_DRV8353_原理图.pdf](schematics/03_flatmcu_STM32G473_DRV8353_原理图.pdf) |
+| 04 | `Cheap FOCer 2 (VESC6 开源改进版)` | `.pdf` | [04_Cheap_FOCer_2_VESC6开源改进版_原理图.pdf](schematics/04_Cheap_FOCer_2_VESC6开源改进版_原理图.pdf) |
+| 05 | `STM32 FOC Control` | `.pdf` | [05_STM32_FOC_Control_原理图.pdf](schematics/05_STM32_FOC_Control_原理图.pdf) |
+| 06 | `VESC BLDC 4 经典电调` | `.pdf` | [06_VESC_BLDC_4_经典电调_原理图.pdf](schematics/06_VESC_BLDC_4_经典电调_原理图.pdf) |
+| 07 | `ODrive v3.5 双路大功率伺服` | `.pdf` | [07_ODrive_v3.5_双路大功率伺服_原理图.pdf](schematics/07_ODrive_v3.5_双路大功率伺服_原理图.pdf) |
+| 08 | `moteus_c1 KiCad 分页原理图 (12 份)` | `.kicad_sch` | [schematics/moteus_c1_KiCad原理图/](schematics/moteus_c1_KiCad原理图/) |
+
 ## 怎么使用
 
 1. 下载某个「直接运行包」并解压，或用 **Code → Download ZIP** 下载全部示例。
@@ -31,7 +44,3 @@
 ![弱磁扩速模型](examples/02-morimoto-1990-field-weakening/images/open-and-run-overview.png)
 
 相关建模规则提供三种交付选择，开工前由用户选择文件形式。[Simulink 清晰建模与模块移植](https://github.com/YANG985-CMD/embedded-foc-simulink-codegen/tree/main/skills/simulink-readable-modeling)
-
-## 开源 FOC 硬件原理图
-
-除 Simulink 仿真示例外，[schematics/](schematics/) 目录还收录了 7 份经典开源 FOC 驱动板 PDF 原理图与 1 套 `moteus_c1` KiCad 分页原理图工程文件，供硬件对照学习。
